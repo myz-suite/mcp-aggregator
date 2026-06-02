@@ -1,0 +1,20 @@
+{
+  "servers": {
+    "filesystem": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "/tmp"],
+      "prefix": "fs",
+      "title": "Filesystem Server",
+      "enabled": true
+    },
+    "memory": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-memory"],
+      "prefix": "mem",
+      "title": "Memory Server",
+      "enabled": true
+    }
+  }
+}
